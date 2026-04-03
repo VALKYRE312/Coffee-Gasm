@@ -1,0 +1,32 @@
+[
+  {
+    "title": "The Art of Latte: Brewing Perfection",
+    "image": "src/assets/images/art_of_latte.jpg",
+    "excerpt": "Discover the secrets behind crafting the perfect latte at home or in your favorite café...",
+    "category": "Brewing"
+  },
+  {
+    "title": "Pour-Over Basics for Home Baristas",
+    "image": "src/assets/images/pourover.jpg",
+    "excerpt": "Learn the right grind size, water temperature, and timing to master pour-over brewing.",
+    "category": "Brewing"
+  },
+  {
+    "title": "Golden Crumbs: The Science of Perfect Croissants",
+    "image": "src/assets/images/croissant.jpg",
+    "excerpt": "From laminating dough to baking temperature, learn how to make bakery-level croissants.",
+    "category": "Baking"
+  },
+  {
+    "title": "Cold Brew Magic: Summer’s Favorite Coffee Trick",
+    "image": "src/assets/images/coldbrew.jpg",
+    "excerpt": "Make refreshing cold brew coffee at home — smooth, bold, and full of flavor.",
+    "category": "Brewing"
+  },
+  {
+    "title": "Cinnamon Swirls: Comfort in Every Bite",
+    "image": "src/assets/images/cinnamon.jpg",
+    "excerpt": "Fluffy, aromatic, and sweet — perfect for cozy mornings and coffee pairings.",
+    "category": "Baking"
+  }
+]
